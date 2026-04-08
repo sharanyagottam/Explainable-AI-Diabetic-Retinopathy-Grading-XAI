@@ -1,0 +1,6 @@
+*.keras
+*.h5
+balanced_train_images/
+wild_images/
+data/
+Base31/
